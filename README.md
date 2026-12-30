@@ -1,9 +1,9 @@
 # AvioWeave Skein
 
-> **Working codename — not yet confirmed by Lewis.** See the `project-naming` convention:
-> this name passed a quick collision check but hasn't been signed off.
+See the `project-naming` convention:
+this name passed a quick collision check but hasn't been signed off.
 
-AvioWeave Skein (working name): a browser IDE for Shuttle scripts, with syntax highlighting and easy git save.
+AvioWeave Skein: a browser IDE for Shuttle scripts, with syntax highlighting and easy git save.
 
 Part of the [AvioWeave](https://github.com/avioweave) family. Tracked issues:
 [avioweave/avioweave#14](https://github.com/avioweave/avioweave/issues/14).
